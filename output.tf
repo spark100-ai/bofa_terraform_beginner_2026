@@ -1,0 +1,2 @@
+# fetch some bucket details
+
